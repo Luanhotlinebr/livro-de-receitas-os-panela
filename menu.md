@@ -12,6 +12,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Panela.
   - [Salada de Alface, Tomate e Cenoura com Ovo](saladas/salada-de-alface-tomate-cenoura-com-ovo.md)
 - [Carnes](carnes/README.md)
   - [Strogonoff de Frango](carnes/strogonoff-de-frango.md)
+  - [Omelete de Mandioquinha e Bacon](carnes/omelete-de-mandioquinha-e-bacon.md)
   - [Frango Xadrez](carnes/frango-xadrez.md)
   - [Carne de Panela](carnes/carne-de-panela.md)
 - [Sopas](sopas/README.md)
