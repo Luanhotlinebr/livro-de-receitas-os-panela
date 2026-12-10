@@ -13,6 +13,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Panela.
   - [Strogonoff de Frango](carnes/strogonoff-de-frango.md)
   - [Frango Xadrez](carnes/frango-xadrez.md)
   - [Carne de Panela](carnes/carne-de-panela.md)
+  - [Omelete de Mandioquinha e Bacon](carnes/omelete-de-mandioquinha-e-bacon.md)
 - [Sopas](sopas/README.md)
   - [Canja de Galinha Rápida](sopas/canja-de-galinha-rapida.md)
   - [Caldo Verde](sopas/caldo-verde.md)
