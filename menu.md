@@ -29,6 +29,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Panela.
   - [Bolinho de Chuva](sobremesas/bolinho-de-chuva.md)
   - [Brigadeiro](sobremesas/brigadeiro.md)
   - [Doce de Caju](sobremesas/doce-de-caju.md)
+  - [Mousse de limão](sobremesas/mousse-de-limao.md)
 
 ## Receitas ordenadas em ordem alfabética
 
@@ -40,6 +41,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Panela.
 - [Frango Xadrez](carnes/frango-xadrez.md)
 - [Lasanha à Bolonhesa](massas/lasanha-a-bolonhesa.md)
 - [Macarrão ao Molho Branco](massas/macarrao-ao-molho-branco.md)
+- [Mousse de limão](sobremesas/mousse-de-limao.md)
 - [Nhoque de Batata](massas/nhoque-de-batata.md)
 - [Petit Gateau](sobremesas/petit-gateau.md)
 - [Pudim de Leite](sobremesas/pudim-de-leite.md)
