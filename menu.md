@@ -26,11 +26,13 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Panela.
   - [Pudim de Leite](sobremesas/pudim-de-leite.md)
   - [Petit Gateau](sobremesas/petit-gateau.md)
   - [Bolinho de Chuva](sobremesas/bolinho-de-chuva.md)
+  - [Brigadeiro](sobremesas/brigadeiro.md)
   - [Doce de Caju](sobremesas/doce-de-caju.md)
 
 ## Receitas ordenadas em ordem alfabética
 
 - [Bolinho de Chuva](sobremesas/bolinho-de-chuva.md)
+- [Brigadeiro](sobremesas/brigadeiro.md)
 - [Caldo Verde](sopas/caldo-verde.md)
 - [Canja de Galinha Rápida](sopas/canja-de-galinha-rapida.md)
 - [Carne de Panela](carnes/carne-de-panela.md)
